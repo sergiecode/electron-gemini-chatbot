@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (IMPORTANTE: No subir esto a Git)
+.env
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Builds
+dist/
+build/
+out/
+
+# Logs
+*.log
+npm-debug.log*
